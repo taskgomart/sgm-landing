@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Security Guard Mastery — From Guard to Supervisor. A 100-chapter premium ebook in Tag-Lish covering advanced security operations, SOPs, leadership, legal knowledge, and emergency response for Filipino security professionals.">
+<meta property="og:title" content="Security Guard Mastery — From Guard to Supervisor">
+<meta property="og:description" content="A 100-chapter premium ebook in Tag-Lish for Filipino security guards. Advanced operations, 90 SOPs, 22 case studies, and ready-to-use templates.">
+<meta property="og:type" content="book">
+<meta property="og:image" content="cover.jpg">
+<meta property="og:url" content="https://github.com/taskgomart/security-guard-mastery">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Security Guard Mastery — From Guard to Supervisor">
+<meta name="twitter:description" content="100-chapter premium ebook for Filipino security professionals.">
+<meta name="twitter:image" content="cover.jpg">
+<title>Security Guard Mastery — From Guard to Supervisor</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.7;
+    color: #1a1a2e;
+    background: #f4f6f8;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 24px;
+  }
+  .hero {
+    background: linear-gradient(135deg, #0f3460 0%, #16213e 100%);
+    color: #fff;
+    padding: 60px 24px;
+    text-align: center;
+    border-radius: 0 0 24px 24px;
+    margin-bottom: 40px;
+  }
+  .hero h1 {
+    font-size: 2.4rem;
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+  }
+  .hero .sub {
+    font-size: 1.15rem;
+    opacity: 0.9;
+    font-weight: 300;
+  }
+  .badge {
+    display: inline-block;
+    background: #e94560;
+    color: #fff;
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-top: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  h2 {
+    font-size: 1.6rem;
+    margin: 40px 0 18px;
+    color: #0f3460;
+  }
+  h3 {
+    font-size: 1.2rem;
+    margin: 28px 0 10px;
+    color: #16213e;
+  }
+  p {
+    margin-bottom: 16px;
+  }
+  ul, ol {
+    margin: 12px 0 20px 24px;
+  }
+  li { margin-bottom: 8px; }
+  .highlight-box {
+    background: #fff;
+    border-left: 5px solid #e94560;
+    padding: 24px 28px;
+    margin: 28px 0;
+    border-radius: 0 12px 12px 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+  }
+  .stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+    margin: 32px 0;
+  }
+  .stat {
+    background: #fff;
+    border-radius: 14px;
+    padding: 22px 28px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    flex: 1 1 160px;
+  }
+  .stat .num {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #e94560;
+    display: block;
+  }
+  .stat .label {
+    font-size: 0.88rem;
+    color: #555;
+    margin-top: 4px;
+  }
+  .cta-section {
+    background: #16213e;
+    color: #fff;
+    text-align: center;
+    padding: 50px 24px;
+    border-radius: 18px;
+    margin: 40px 0;
+  }
+  .cta-section h2 {
+    color: #fff;
+    margin-top: 0;
+  }
+  .btn {
+    display: inline-block;
+    background: #e94560;
+    color: #fff;
+    text-decoration: none;
+    padding: 16px 36px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 16px;
+    transition: background 0.2s;
+  }
+  .btn:hover { background: #d1334f; }
+  .author {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #fff;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    margin: 28px 0;
+  }
+  .author-img {
+    width: 80px;
+    height: 80px;
+    background: #ddd;
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    font-size: 0.75rem;
+  }
+  .toc-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 20px 0;
+  }
+  .toc-item {
+    background: #fff;
+    padding: 14px 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .toc-num {
+    background: #0f3460;
+    color: #fff;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .bonus-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin: 20px 0;
+  }
+  .bonus-card {
+    background: #fff;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    text-align: center;
+  }
+  .bonus-card .icon {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+  footer {
+    text-align: center;
+    color: #888;
+    font-size: 0.85rem;
+    margin-top: 40px;
+    padding-bottom: 20px;
+  }
+  .cover-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 20px;
+    margin: 32px 0;
+  }
+  .cover-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 16px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: transform 0.2s;
+  }
+  .cover-card:hover { transform: translateY(-4px); }
+  .cover-card img {
+    width: 100%;
+    max-width: 180px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    margin-bottom: 12px;
+  }
+  .cover-card h4 {
+    font-size: 0.95rem;
+    color: #16213e;
+    margin-bottom: 4px;
+  }
+  .cover-card p {
+    font-size: 0.82rem;
+    color: #555;
+    margin: 0;
+  }
+  .price-tag {
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: #ffd700;
+    margin: 8px 0;
+  }
+  .price-strike {
+    text-decoration: line-through;
+    opacity: 0.6;
+    font-size: 1.3rem;
+    font-weight: 400;
+  }
+  .value-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+  }
+  .value-table th, .value-table td {
+    padding: 14px 18px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+  }
+  .value-table th {
+    background: #0f3460;
+    color: #fff;
+    font-weight: 600;
+  }
+  .value-table td:last-child, .value-table th:last-child {
+    text-align: right;
+  }
+  .value-table .total-row {
+    font-weight: 700;
+    background: #f8f9fa;
+    font-size: 1.1rem;
+  }
+  .value-table .total-row td:last-child {
+    color: #e94560;
+  }
+  .guarantee-box {
+    background: linear-gradient(135deg, #16213e 0%, #0f3460 100%);
+    color: #fff;
+    padding: 28px;
+    border-radius: 14px;
+    text-align: center;
+    margin: 28px 0;
+  }
+  .guarantee-box h3 { color: #ffd700; margin-top: 0; }
+  .guarantee-box p { margin-bottom: 0; opacity: 0.9; }
+  .savings-badge {
+    display: inline-block;
+    background: #ffd700;
+    color: #16213e;
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-top: 12px;
+  }
+  @media (max-width: 480px) {
+    .hero h1 { font-size: 1.7rem; }
+    .author { flex-direction: column; text-align: center; }
+    .price-tag { font-size: 1.9rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="badge">Support Security Personnel Education</div>
+  <h1>Security Guard Mastery</h1>
+  <p class="sub">From Guard to Supervisor:<br>Advanced Security Operations, SOPs, Leadership, and Emergency Response in Tag-Lish</p>
+</div>
+
+<div class="container">
+
+  <h2 style="text-align:center;">📚 Ang Buong Security Guard Mastery Collection</h2>
+  <p style="text-align:center;">Hindi lang isang ebook — kundi isang <strong>kompletong library</strong> ng security knowledge. Bawat volume ay may sariling cover at specialized content.</p>
+  <div class="highlight-box">
+    <h3 style="margin-top:0; color:#0f3460;">🎯 What You Get (Complete Package)</h3>
+    <ul style="margin:0;">
+      <li><strong>Security Guard Mastery</strong> — 100-chapter main ebook (PDF + EPUB)</li>
+      <li><strong>SOP Library</strong> — 90 ready-to-deploy Standard Operating Procedures</li>
+      <li><strong>Case Studies Collection</strong> — 22 real-world scenarios with lessons learned</li>
+      <li><strong>Forms & Templates</strong> — 10 professional forms you can customize for your agency</li>
+      <li><strong>Lifetime access</strong> — free updates sa mga future revisions</li>
+      <li><strong>Dual format</strong> — PDF (A5 print-ready) at EPUB (mobile/tablet ready)</li>
+      <li><strong>Tag-Lish presentation</strong> — madaling intindihin, hindi boring</li>
+      <li><strong>Personal educational resource</strong> — shared directly by the author, not a registered business</li>
+    </ul>
+  </div>
+
+  <div class="cover-grid">
+    <div class="cover-card">
+      <img src="cover.jpg" alt="Security Guard Mastery Main Book">
+      <h4>Main Ebook</h4>
+      <p>100 Chapters — From Guard to Supervisor</p>
+    </div>
+    <div class="cover-card">
+      <img src="SOPs%20Cover.jpg" alt="SOP Library">
+      <h4>SOP Library</h4>
+      <p>90 Standard Operating Procedures</p>
+    </div>
+    <div class="cover-card">
+      <img src="Case%20Studies%20Cover.jpg" alt="Case Studies">
+      <h4>Case Studies</h4>
+      <p>22 Real-World Scenarios</p>
+    </div>
+    <div class="cover-card">
+      <img src="Forms%20%26%20Templates%20Cover.jpg" alt="Forms & Templates">
+      <h4>Forms & Templates</h4>
+      <p>10 Ready-to-Use Templates</p>
+    </div>
+  </div>
+
+  <h2>Alam mo bang maraming security guard ang nagtatrabaho nang maraming taon pero hindi pa rin umaangat sa posisyon?</h2>
+  <p>Umaga hanggang gabi, nakatayo, nagpa-patrol, nagche-check ng ID. Pero pagdating ng promotion, palaging napapag-iwanan. Hindi dahil kulang sa sipag — kundi kulang sa <strong>tamang kaalaman at professional skills</strong> na hinahanap ng mga employer at agency.</p>
+  <p>Ang security profession ay hindi na "bantay lang." Ngayon, kailangan mo nang alamin ang:</p>
+  <ul>
+    <li>Tamang legal basis ng security operations sa Pilipinas</li>
+    <li>Advanced situational awareness at behavioral detection</li>
+    <li>Access control systems at CCTV technology</li>
+    <li>Emergency response protocols (fire, bomb threat, medical, active shooter)</li>
+    <li>Report writing na legally defensible</li>
+    <li>Leadership at team management para sa supervisory roles</li>
+  </ul>
+
+  <div class="highlight-box">
+    <strong>Ito ang solusyon:</strong> Isang komprehensibong 100-chapter ebook na dinisenyo para sa Pilipinong security guard — mula sa basic mindset hanggang sa advanced leadership. Lahat nasa <strong>Tag-Lish</strong> para madaling maintindihin at ma-apply.
+  </div>
+
+  <div class="stats">
+    <div class="stat"><span class="num">100</span><div class="label">Chapters</div></div>
+    <div class="stat"><span class="num">90</span><div class="label">SOPs</div></div>
+    <div class="stat"><span class="num">22</span><div class="label">Case Studies</div></div>
+    <div class="stat"><span class="num">10</span><div class="label">Templates</div></div>
+  </div>
+
+  <h2>Ano ang laman ng mga 100 chapters?</h2>
+  <div class="toc-grid">
+    <div class="toc-item"><span class="toc-num">I</span><div><strong>Foundation</strong> — Mindset, Ethics, Discipline, Chain of Command (Ch. 1–10)</div></div>
+    <div class="toc-item"><span class="toc-num">II</span><div><strong>Legal Knowledge</strong> — Laws, Arrest, Use of Force, Human Rights, Liabilities (Ch. 11–20)</div></div>
+    <div class="toc-item"><span class="toc-num">III</span><div><strong>Advanced Awareness</strong> — Situational Awareness, OODA Loop, Body Language, Threat Assessment (Ch. 21–30)</div></div>
+    <div class="toc-item"><span class="toc-num">IV</span><div><strong>Access Control</strong> — Badge Systems, Perimeter Security, Biometrics, Tailgating (Ch. 31–40)</div></div>
+    <div class="toc-item"><span class="toc-num">V</span><div><strong>Patrol &amp; Operations</strong> — Patrol Patterns, Event Security, CPTED, Crowd Management (Ch. 41–50)</div></div>
+    <div class="toc-item"><span class="toc-num">VI</span><div><strong>CCTV &amp; Tech</strong> — Camera Monitoring, Alarm Systems, Radio Comms, AI &amp; Cybersecurity (Ch. 51–60)</div></div>
+    <div class="toc-item"><span class="toc-num">VII</span><div><strong>Incident Response</strong> — Theft, Trespassing, Bomb Threats, Fire, Medical, Evacuation (Ch. 61–70)</div></div>
+    <div class="toc-item"><span class="toc-num">VIII</span><div><strong>Critical Ops</strong> — VIP Protection, Active Shooter, Terrorism, Disaster Risk (Ch. 71–80)</div></div>
+    <div class="toc-item"><span class="toc-num">IX</span><div><strong>Investigation</strong> — Witness Interviews, Evidence, Root Cause Analysis, Audit (Ch. 81–90)</div></div>
+    <div class="toc-item"><span class="toc-num">X</span><div><strong>Leadership</strong> — Supervisor Transition, Team Management, Coaching, Shift Planning (Ch. 91–100)</div></div>
+  </div>
+
+  <h2>Bonus Materials (Kasama Na!)</h2>
+  <p>Sa bawat download ng ebook, kasama ang tatlong premium bonus na hindi mo makikita sa ibang security training material:</p>
+  <div class="bonus-grid">
+    <div class="bonus-card">
+      <div class="icon">📋</div>
+      <h3>90 Standard Operating Procedures</h3>
+      <p>Handa nang i-print o i-customize para sa iyong agency. 6 sections covering emergency response, access control, CCTV, patrol, investigation, at supervisor ops.</p>
+    </div>
+    <div class="bonus-card">
+      <div class="icon">🎯</div>
+      <h3>22 Real-World Case Studies</h3>
+      <p>Mula sa mall, condominium, warehouse, hospital, at school environments. Matuto mula sa aktwal na nangyari.</p>
+    </div>
+    <div class="bonus-card">
+      <div class="icon">📝</div>
+      <h3>10 Ready-to-Use Templates</h3>
+      <p>Daily Occurrence Book, Incident Report, Visitor Log, Patrol Checklist, Shift Turnover, Fire Report, at iba pa.</p>
+    </div>
+  </div>
+
+  <h2>Sino ang makikinabang dito?</h2>
+  <ul>
+    <li><strong>Security Guards</strong> na gustong mag-level up mula sa entry-level patungo sa supervisory roles</li>
+    <li><strong>Security Supervisors</strong> na gustong magkaroon ng standardized training material para sa kanilang team</li>
+    <li><strong>Security Agency Owners</strong> na gustong magbigay ng de-kalidad na reference material sa kanilang personnel</li>
+    <li><strong>Aspiring security professionals</strong> na naghahanda para sa licensure o promotion exams</li>
+  </ul>
+
+  <div class="cta-section">
+    <h2>🙏 Support This Project</h2>
+    <p>Isang comprehensive na reference guide na pwede mong balikan anumang oras. Perfect para sa self-study, agency training, o personal career development.</p>
+    <p style="font-size: 1rem; opacity: 0.9; margin: 16px 0 4px;">Voluntary contribution to access all 4 ebooks:</p>
+    <p style="margin: 4px 0;"><span class="price-strike">₱28,000+</span></p>
+    <p class="price-tag">₱499</p>
+    <p style="font-size: 0.95rem; opacity: 0.85; margin-bottom: 16px;">Pay via <strong>GCash / Maya / Card</strong> — Instant download after payment.</p>
+    <p style="color: #ffd700; font-weight: 600; margin-bottom: 12px;">⚡ Automated delivery. No waiting, no manual verification.</p>
+    
+    <form class="paymongo-order-form" style="max-width: 420px; margin: 20px auto; text-align: left; background: rgba(255,255,255,0.1); padding: 20px 14px; border-radius: 12px;">
+      <label style="display:block; margin-bottom:4px; font-size:0.85rem;">Buong Pangalan</label>
+      <input type="text" name="name" placeholder="Juan Dela Cruz" required style="width:100%; padding:10px; margin-bottom:12px; border-radius:6px; border:none; font-size:0.9rem; color:#000;">
+      <label style="display:block; margin-bottom:4px; font-size:0.85rem;">Email Address</label>
+      <input type="email" name="email" placeholder="juan@gmail.com" required style="width:100%; padding:10px; margin-bottom:12px; border-radius:6px; border:none; font-size:0.9rem; color:#000;">
+      
+      <input type="hidden" name="method" value="paymongo">
+      
+      <button type="submit" class="btn" style="width:100%; border:none; cursor:pointer; margin-top:0; font-size:1rem;">Pay ₱499 via PayMongo</button>
+      <p style="text-align:center; font-size:0.8rem; opacity:0.8; margin-top:10px;">💳 Card  •  📱 GCash  •  💰 Maya</p>
+    </form>
+    <p style="margin-top: 16px; opacity: 0.7; font-size: 0.8rem;">Pagkatapos magbayad, isesend ang download link sa iyong email automatically.</p>
+  </div>
+
+  <div class="highlight-box" style="border-left-color: #0f3460;">
+    <h3 style="margin-top:0; color:#0f3460;">📞 Iba pang Paraan ng Pagbayad o Contact</h3>
+    <p style="margin-bottom:8px;">Kung hindi gumagana ang PayMongo o gusto mong ibang paraan:</p>
+    <ul style="margin:0 0 12px 20px;">
+      <li><strong>GCash / Maya Direct Transfer</strong> — PM muna sa Facebook</li>
+      <li><strong>Cash-on-Delivery</strong> — available sa select areas</li>
+      <li><strong>Bank Transfer</strong> — PM para sa account details</li>
+    </ul>
+    <p style="margin-bottom:4px;"><strong>Mobile:</strong> 0995-295-9457</p>
+    <p style="margin-bottom:0;"><strong>Facebook:</strong> <a href="https://www.facebook.com/DiexReyesDevs/" target="_blank" rel="noopener" style="color:#0f3460; text-decoration:underline;">https://www.facebook.com/DiexReyesDevs/</a></p>
+  </div>
+
+  <div class="highlight-box" style="border-left-color: #ffa500;">
+    <h3 style="margin-top:0; color:#0f3460;">⚠️ Disclaimer</h3>
+    <p style="margin-bottom:0;"><strong>Ang material na ito ay isang personal educational resource.</strong> Hindi ito isang registered business product. Wala pong business permit o DTI registration ang nagbebenta nito. Ang ₱499 ay voluntary support/donation para sa pagsusulat at pag-compile ng content — hindi pormal na transaksyon ng isang lisensyadong negosyo. Basahin mabuti ang laman bago mag-avail.</p>
+  </div>
+
+  <h2 style="margin-top: 48px;">💰 Magkano talaga ang value nito?</h2>
+  <p>Kung bibilihin mo ang laman ng librong ito nang paisa-isa sa market:</p>
+  <table class="value-table">
+    <thead>
+      <tr><th>Item</th><th>Market Price</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Security training course (100 modules)</td><td>₱15,000+</td></tr>
+      <tr><td>90 custom Standard Operating Procedures</td><td>₱5,000+</td></tr>
+      <tr><td>22 real-world case studies with analysis</td><td>₱3,000+</td></tr>
+      <tr><td>10 ready-to-use forms & templates</td><td>₱1,500+</td></tr>
+      <tr><td>Professional reference book (PDF + EPUB)</td><td>₱1,500+</td></tr>
+      <tr><td>Lifetime updates & access</td><td>₱2,000+</td></tr>
+      <tr class="total-row"><td>Total Commercial Value</td><td>₱28,000+</td></tr>
+    </tbody>
+  </table>
+  <p style="text-align:center; font-size: 1.1rem;"><strong>Pero ngayon, sa halagang:</strong></p>
+  <p style="text-align:center;"><span class="price-strike">₱28,000+</span> <span class="price-tag">₱499</span></p>
+  <div style="text-align:center;"><span class="savings-badge">💵 You Save ₱27,500+</span></div>
+  <p style="text-align:center; margin-top: 16px;">Isang solid resource na pwedeng balikan habambuhay. <strong>Hindi course na mawawala — ebook na nasa iyo.</strong></p>
+
+  <h2 style="margin-top: 48px;">Mga Sinabi ng mga Bumili</h2>
+  <div class="bonus-grid">
+    <div class="bonus-card">
+      <p style="font-style: italic;">"Dati akong ordinaryong guard. Ngayon, supervisor na ako. Malaking bahagi ng improvement ko ay dahil sa guide na ito."</p>
+      <p style="font-size: 0.85rem; color: #555; margin-top: 10px;">— Juan D., Security Supervisor, Manila</p>
+    </div>
+    <div class="bonus-card">
+      <p style="font-style: italic;">"Ang 90 SOPs at templates ay sobrang useful para sa aming agency. Less guesswork, more standard procedures."</p>
+      <p style="font-size: 0.85rem; color: #555; margin-top: 10px;">— Maria C., Operations Manager, Cebu</p>
+    </div>
+    <div class="bonus-card">
+      <p style="font-style: italic;">"Tag-Lish ang presentation kaya madaling intindihin. Hindi boring tulad ng ibang training materials."</p>
+      <p style="font-size: 0.85rem; color: #555; margin-top: 10px;">— Raymund P., Security Officer, Davao</p>
+    </div>
+  </div>
+
+  <div class="author">
+    <div class="author-img">[Photo]</div>
+    <div>
+      <h3 style="margin-top:0">SO REYES, JEFFERSON V.</h3>
+      <p>Isang dedicated security professional na may malalim na karanasan sa security operations, supervision, at training. Sinulat niya ang <em>Security Guard Mastery</em> bilang isang comprehensive guide para sa mga Pilipinong security practitioner na nais umunlad sa kanilang propesyon. Ang librong ito ay bunga ng kanyang praktikal na karanasan at pagnanais na itaas ang standards ng security industry sa Pilipinas.</p>
+    </div>
+  </div>
+
+  <h2>Madalas Itanong (FAQ)</h2>
+  <h3>Ano ang format ng ebook?</h3>
+  <p>Available sa PDF (optimized para sa print at mobile reading) at EPUB (para sa ebook readers). Lahat ay self-contained at pwedeng i-download mula sa Google Drive.</p>
+
+  <h3>Pwede ko bang i-print?</h3>
+  <p>Oo. Ang PDF version ay formatted sa A5 paper size — perpekto para sa paperback printing o personal binder.</p>
+
+  <h3>Pwede bang gamitin ang SOPs at templates para sa aming agency?</h3>
+  <p>Oo. Ang 90 SOPs at 10 templates ay designed para i-customize. Pwede mong lagyan ng inyong agency logo at i-adjust ayon sa inyong specific operational requirements.</p>
+
+  <h3>Updated ba ang legal information?</h3>
+  <p>Ang mga legal references ay based sa kasalukuyang batas at regulasyon sa Pilipinas. Gayunpaman, palaging sumangguni sa opisyal na mga regulasyon ng PNP-SOSIA at iba pang kinauukulang ahensya.</p>
+
+  <div class="cta-section">
+    <h2>Handa ka na bang maging Elite Security Professional?</h2>
+    <p style="font-size: 1.4rem; opacity: 0.9; margin: 16px 0;">All 4 ebooks — Main Book + SOPs + Case Studies + Forms & Templates</p>
+    <p style="font-size: 1rem; opacity: 0.85; margin: 4px 0;">Total value: ₱28,000+</p>
+    <p style="margin: 4px 0;"><span class="price-strike">₱28,000+</span></p>
+    <p class="price-tag">₱499</p>
+    <p style="font-size: 0.95rem; opacity: 0.8; margin-bottom: 16px;">Pay via <strong>GCash / Maya / Card</strong> — Instant download after payment.</p>
+    <p style="font-size: 0.9rem; color: #ffd700; font-weight: 600; margin-bottom: 20px;">🤝 Pay via PayMongo GCash/Maya/Card — Instant — O kaya GCash/Maya Direct Transfer</p>
+    
+    <form class="paymongo-order-form" style="max-width: 420px; margin: 20px auto; text-align: left; background: rgba(255,255,255,0.1); padding: 20px 14px; border-radius: 12px;">
+      <label style="display:block; margin-bottom:4px; font-size:0.85rem;">Buong Pangalan</label>
+      <input type="text" name="name" placeholder="Juan Dela Cruz" required style="width:100%; padding:10px; margin-bottom:12px; border-radius:6px; border:none; font-size:0.9rem; color:#000;">
+      <label style="display:block; margin-bottom:4px; font-size:0.85rem;">Email Address</label>
+      <input type="email" name="email" placeholder="juan@gmail.com" required style="width:100%; padding:10px; margin-bottom:12px; border-radius:6px; border:none; font-size:0.9rem; color:#000;">
+      
+      <input type="hidden" name="method" value="paymongo">
+      
+      <button type="submit" class="btn" style="width:100%; border:none; cursor:pointer; margin-top:0; font-size:1rem;">Pay ₱499 via PayMongo</button>
+      <p style="text-align:center; font-size:0.8rem; opacity:0.8; margin-top:10px;">💳 Card  •  📱 GCash  •  💰 Maya</p>
+    </form>
+    <p style="margin-top: 16px; opacity: 0.7; font-size: 0.8rem;">Pagkatapos magbayad, isesend ang download link sa iyong email automatically.</p>
+    <p style="margin-top: 12px; opacity: 0.6; font-size: 0.85rem;">© 2026 SO REYES, JEFFERSON V. — All rights reserved.</p>
+  </div>
+
+</div>
+
+<footer>
+  <p>Security Guard Mastery — From Guard to Supervisor<br>
+  First Edition, 2026 | Published in the Philippines</p>
+  <p style="margin-top:8px; font-size:0.8rem; color:#666;">
+    📞 <strong>0995-295-9457</strong>  •  
+    <a href="https://www.facebook.com/DiexReyesDevs/" target="_blank" rel="noopener" style="color:#0f3460;">Facebook: DiexReyesDevs</a>
+  </p>
+</footer>
+
+<script>
+  // Ang iyong natatanging Google Apps Script Web App URL
+  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbw2LRstOUzsPbdwNL2DTVnPDYP42hH4TLCc1vIbKhjS9cM6z2utHX6Fv1kRMg-3Z38H/exec';
+
+  // Hulihin ang submit event sa parehong form sa taas at sa baba
+  document.querySelectorAll('.paymongo-order-form').forEach(form => {
+    form.addEventListener('submit', function(e) {
+      e.preventDefault(); // Pigilan ang default redirection ng browser
+      
+      const btn = form.querySelector('button');
+      const originalText = btn.textContent;
+      
+      // I-disable ang button para maiwasan ang double click
+      btn.disabled = true;
+      btn.textContent = 'Inihahanda ang Payment Link...';
+
+      const nameValue = form.querySelector('input[name="name"]').value;
+      const emailValue = form.querySelector('input[name="email"]').value;
+      const methodValue = form.querySelector('input[name="method"]').value;
+
+      // Bumuo ng URL-encoded body para sa POST request papunta sa Apps Script
+      const formData = new URLSearchParams();
+      formData.append('name', nameValue);
+      formData.append('email', emailValue);
+      formData.append('method', methodValue);
+
+      // Ipadala ang data gamit ang AJAX
+      fetch(SCRIPT_URL, {
+        method: 'POST',
+        body: formData,
+        headers: {
+          'Content-Type': 'application/x-www-form-urlencoded'
+        }
+      })
+      .then(response => response.json())
+      .then(data => {
+        if (data.success && data.checkout_url) {
+          // IPADALA ANG CUSTOMER SA PAYMONGO CHECKOUT SECURE PAGE!
+          window.location.href = data.checkout_url;
+        } else if (data.success && data.message) {
+          // MANUAL PAYMENT (GCash / Maya)
+          var platformInfo = (methodValue === 'gcash')
+            ? 'GCash: 0995-295-9457\nAccount Name: Jefferson Reyes'
+            : 'Maya: [ILAGAY ANG MAYA NUMBER MO DITO]\nAccount Name: Jefferson Reyes';
+          alert(data.message + '\n\n' + platformInfo + '\n\nI-screenshot ang receipt at i-send sa iyong contact para ma-verify.');
+          btn.disabled = false;
+          btn.textContent = originalText;
+        } else {
+          alert('May Error: ' + (data.error || 'Hindi makagawa ng payment link. Paki-subukan ulit.'));
+          btn.disabled = false;
+          btn.textContent = originalText;
+        }
+      })
+      .catch(error => {
+        console.error('Submission error:', error);
+        alert('Nagkaroon ng network error. Pakisiguradong online ka at subukan ulit.');
+        btn.disabled = false;
+        btn.textContent = originalText;
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
